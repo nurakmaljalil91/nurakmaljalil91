@@ -9,5 +9,5 @@
 
 ## Languages in my public repositories
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nurakmaljalil91&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=nurakmaljalil91&layout=compact)](https://github.com/stats-organization/github-stats-extended)
 
